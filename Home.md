@@ -1,4 +1,4 @@
-# GSoC project
+# GSoC project- Phase2
 
 ## Current Week [July 10,2016 - July 17,2016]
 
