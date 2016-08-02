@@ -17,9 +17,9 @@
 ##### Wednesday August 3,2016
 * [In Progress] pbh5tools.
 
-## Past Weeks [July 18,2016 - July 24,2016]
+## Past Weeks 
 
-### Week 10
+### Week 10 [July 18,2016 - July 24,2016]
 ###Plan
 * Find a way to update images from Bioshadock in galaxy tool.
 
