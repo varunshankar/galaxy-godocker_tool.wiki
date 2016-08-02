@@ -1,16 +1,33 @@
 # GSoC project- Phase2
 
-## Current Week [July 18,2016 - July 24,2016]
+## Current Week [August 1,2016 - August 7,2016]
+###Plan
+* Make pull request for tutorial on Building runner for galaxy.
+* Work on Issue 2:Updating Images from Bioshadock.
+* Work on Issue 6:Understand and demonstrate the functionality of pbh5tools.
+
+###Progress
+##### Monday August 1,2016
+* [Completed] Verifying references used in wiki doc.
+* [In Progress] Understanding pbh5tools.
+
+##### Tuesday August 2,2016
+* [Completed] Pull request made for tutorial on Building runner for galaxy.
+
+##### Wednesday August 3,2016
+* [In Progress] pbh5tools.
+
+## Past Weeks [July 18,2016 - July 24,2016]
+
+### Week 10
 ###Plan
 * Find a way to update images from Bioshadock in galaxy tool.
 
 ###Progress
 ##### Wednesday July 20,2016
-* [In Progress] Find a way to update images from Bioshadock in galaxy tool.
+* [In Progress] Looking at ways to update images from Bioshadock in galaxy tool.
 
-## Past Weeks
 ### Week 9 [June 11,2016 - July 17,2016]
-
 ####Plan
 * Read about galaxy tool development.
 * Run and test existing GoDocker tool.
